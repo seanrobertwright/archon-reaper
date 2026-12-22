@@ -122,4 +122,4 @@ install.ps1, install.sh    link or copy the skill into ~/.claude/skills
 
 ## License
 
-[MIT](LICENSE)
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms for everyone except Anthropic, PBC; see [the-shop/mitnc](https://github.com/the-shop/mitnc).
